@@ -1,103 +1,207 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-
+    <meta name="description" content="Revista digital con noticias, deportes y tecnología.">
+    <title>Enfoque | Revista Digital</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+    <header class="encabezado" id="inicio">
+        <nav class="navegacion" aria-label="Navegación principal">
+            <a class="marca" href="#inicio" aria-label="Ir al inicio">
+                <span class="marca-icono">E</span>
+                <span>Enfoque</span>
+            </a>
 
-    <header>
-
-        <h1>Revista Digital</h1>
-
-        <nav>
-
-            <ul>
-
-                <li><a href="">Home</a></li>
-                <li><a href="">News</a></li>
-                <li><a href="">Sports</a></li>
-                <li><a href="">Technologies</a></li>
-
+            <ul class="menu">
+                <li><a class="activo" href="#inicio">Inicio</a></li>
+                <li><a href="#noticias">Noticias</a></li>
+                <li><a href="#deportes">Deportes</a></li>
+                <li><a href="#tecnologia">Tecnología</a></li>
             </ul>
-
         </nav>
-
     </header>
 
     <main>
-
-        <h2>Contenido Principal</h2>
-
-        <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis, id doloribus! Fugit pariatur tenetur non
-            minima distinctio ullam deserunt voluptates dignissimos culpa. Et, inventore. Repellat saepe officia
-            doloribus tenetur cum aperiam labore impedit quod nisi at minus vel consequatur numquam optio architecto
-            odio aliquid, sit dignissimos molestiae debitis aut! Reiciendis deleniti totam iste officia mollitia quos
-            nam sequi omnis dicta eaque quia similique rem, vitae nemo reprehenderit suscipit ad voluptatibus saepe a?
-            Voluptas dolor ab natus odio optio odit a, unde, reprehenderit eos alias doloremque obcaecati esse facilis
-            blanditiis molestiae recusandae sint atque culpa, dolores architecto nam illo voluptatibus nobis.
-        </p>
-
-    </main>
-
-    <div class="container">
-
-        <section>
-            <article>
-                <h3>Las noticias más impactantes...</h3>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non blanditiis voluptate in beatae nobis
-                    odit, enim minima id temporibus eius quod vero error culpa labore. Molestiae cum repudiandae ipsum
-                    tenetur minus reiciendis labore itaque voluptatibus optio blanditiis reprehenderit deleniti ratione
-                    aspernatur totam, accusantium delectus placeat rerum, quas quaerat. Consectetur, explicabo.
+        <section class="portada" aria-labelledby="titulo-portada">
+            <div class="portada-contenido">
+                <p class="etiqueta">Edición semanal · Agosto 2026</p>
+                <h1 id="titulo-portada">Historias que explican <span>nuestro mundo</span></h1>
+                <p class="portada-texto">
+                    Una mirada clara a las noticias, el deporte y la tecnología que están transformando
+                    nuestra vida cotidiana.
                 </p>
-            </article>
+                <a class="boton" href="#noticias">Explorar edición <span aria-hidden="true">→</span></a>
+            </div>
 
-            <article>
-                <h3>Lo mejor del deporte...</h3>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non blanditiis voluptate in beatae nobis
-                    odit, enim minima id temporibus eius quod vero error culpa labore. Molestiae cum repudiandae ipsum
-                    tenetur minus reiciendis labore itaque voluptatibus optio blanditiis reprehenderit deleniti ratione
-                    aspernatur totam, accusantium delectus placeat rerum, quas quaerat. Consectetur, explicabo.
-                </p>
-            </article>
-
-            <article>
-                <h3>Avances en tecnología...</h3>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non blanditiis voluptate in beatae nobis
-                    odit, enim minima id temporibus eius quod vero error culpa labore. Molestiae cum repudiandae ipsum
-                    tenetur minus reiciendis labore itaque voluptatibus optio blanditiis reprehenderit deleniti ratione
-                    aspernatur totam, accusantium delectus placeat rerum, quas quaerat. Consectetur, explicabo.
-                </p>
-            </article>
-
-
+            <aside class="portada-dato" aria-label="Dato destacado">
+                <span class="dato-numero">03</span>
+                <p>temas esenciales para mantenerte al día</p>
+            </aside>
         </section>
 
-        <aside>
-            <h4>Lo último en tecnología...</h4>
-            <p>
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odit enim quos vitae sit provident. Vel
-                impedit quam est harum itaque magnam corrupti perspiciatis, molestias ducimus!
-            </p>
-        </aside>
+        <section class="bloque" id="noticias" aria-labelledby="titulo-noticias">
+            <div class="titulo-seccion">
+                <div>
+                    <p class="etiqueta">Actualidad</p>
+                    <h2 id="titulo-noticias">Noticias destacadas</h2>
+                </div>
+                <a href="#agenda">Ver agenda <span aria-hidden="true">↗</span></a>
+            </div>
 
-    </div>
+            <div class="rejilla-articulos">
+                <article class="tarjeta tarjeta-principal">
+                    <div class="tarjeta-imagen imagen-noticias" role="img"
+                        aria-label="Vista urbana representando las noticias de actualidad">
+                        <span>Informe especial</span>
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <p class="categoria">Sociedad</p>
+                        <h3>Nuevas ideas impulsan el desarrollo de nuestras comunidades</h3>
+                        <p>
+                            Proyectos ciudadanos demuestran que la colaboración y la creatividad pueden generar
+                            cambios positivos y duraderos.
+                        </p>
+                        <a href="#agenda" class="leer-mas">Leer resumen <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-numero">01</div>
+                    <div class="tarjeta-contenido">
+                        <p class="categoria">Educación</p>
+                        <h3>El aprendizaje digital abre nuevas oportunidades</h3>
+                        <p>Herramientas accesibles acercan el conocimiento a estudiantes de todo el país.</p>
+                        <a href="#agenda" class="leer-mas">Leer resumen <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-numero">02</div>
+                    <div class="tarjeta-contenido">
+                        <p class="categoria">Ambiente</p>
+                        <h3>Acciones sencillas para construir ciudades más verdes</h3>
+                        <p>Comunidades organizadas recuperan espacios y promueven hábitos responsables.</p>
+                        <a href="#agenda" class="leer-mas">Leer resumen <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="franja" id="deportes" aria-labelledby="titulo-deportes">
+            <div class="bloque">
+                <div class="titulo-seccion titulo-claro">
+                    <div>
+                        <p class="etiqueta">Pasión y disciplina</p>
+                        <h2 id="titulo-deportes">Pulso deportivo</h2>
+                    </div>
+                    <p class="numero-edicion">#DEPORTE</p>
+                </div>
+
+                <div class="deportes-contenido">
+                    <article class="destacado-deporte">
+                        <p class="categoria">Historia de la semana</p>
+                        <h3>La constancia convierte cada reto en una nueva meta</h3>
+                        <p>
+                            Atletas jóvenes combinan estudio, entrenamiento y trabajo en equipo para representar
+                            con orgullo a sus comunidades.
+                        </p>
+                        <a class="boton boton-claro" href="#agenda">Conocer historias</a>
+                    </article>
+
+                    <div class="tabla-contenedor" id="agenda">
+                        <table>
+                            <caption>Agenda deportiva de la semana</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Día</th>
+                                    <th scope="col">Actividad</th>
+                                    <th scope="col">Hora</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Lun</td>
+                                    <td>Atletismo universitario</td>
+                                    <td>15:00</td>
+                                </tr>
+                                <tr>
+                                    <td>Mié</td>
+                                    <td>Baloncesto regional</td>
+                                    <td>18:30</td>
+                                </tr>
+                                <tr>
+                                    <td>Sáb</td>
+                                    <td>Fútbol comunitario</td>
+                                    <td>10:00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bloque tecnologia" id="tecnologia" aria-labelledby="titulo-tecnologia">
+            <div class="titulo-seccion">
+                <div>
+                    <p class="etiqueta">Innovación</p>
+                    <h2 id="titulo-tecnologia">Tecnología para todos</h2>
+                </div>
+            </div>
+
+            <div class="rejilla-tecnologia">
+                <article class="tema-tecnologia">
+                    <span class="icono-tema" aria-hidden="true">AI</span>
+                    <div>
+                        <p class="categoria">Inteligencia artificial</p>
+                        <h3>Una herramienta que transforma la forma de aprender</h3>
+                        <p>
+                            El uso responsable de nuevas plataformas puede apoyar la investigación, organizar ideas
+                            y facilitar tareas cotidianas sin reemplazar el pensamiento crítico.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="tema-tecnologia">
+                    <span class="icono-tema" aria-hidden="true">&lt;/&gt;</span>
+                    <div>
+                        <p class="categoria">Desarrollo web</p>
+                        <h3>HTML y CSS siguen construyendo la Web</h3>
+                        <p>
+                            Estructuras semánticas y diseños adaptables permiten crear experiencias rápidas,
+                            accesibles y agradables en cualquier dispositivo.
+                        </p>
+                    </div>
+                </article>
+
+                <aside class="nota">
+                    <p class="etiqueta">Consejo digital</p>
+                    <blockquote>
+                        “La mejor tecnología es la que resuelve un problema de forma sencilla.”
+                    </blockquote>
+                    <p>Explora, aprende y crea con responsabilidad.</p>
+                </aside>
+            </div>
+        </section>
+    </main>
 
     <footer>
-        <strong>JLuisXP - UMG Cuilapa 2026</strong>
+        <div class="pie-contenido">
+            <div>
+                <a class="marca marca-pie" href="#inicio">
+                    <span class="marca-icono">E</span>
+                    <span>Enfoque</span>
+                </a>
+                <p>Información para comprender, ideas para avanzar.</p>
+            </div>
+            <p><strong>JLuisXP · UMG Cuilapa</strong><br>Proyecto académico 2026</p>
+        </div>
     </footer>
-
 </body>
-
-
 
 </html>
